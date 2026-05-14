@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.idea/
+outputs/
+err_*.png
+gas_error.png
