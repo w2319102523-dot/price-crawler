@@ -2,8 +2,9 @@ name: Daily price crawl
 
 on:
   schedule:
-    # 15:30 UTC = 23:30 Asia/Shanghai
-    - cron: "30 15 * * *"
+    # Temporary trigger test: every 5 minutes.
+    # After GitHub schedule is confirmed, change this back to "30 15 * * *".
+    - cron: "*/5 * * * *"
   workflow_dispatch:
 
 permissions:
